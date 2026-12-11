@@ -232,7 +232,7 @@ export default async function TruckDetailPage({
               <div className="mt-8 flex flex-col gap-3 sm:flex-row">
                 <TruckInquiryModalWrapper truck={truck} />
                 <a
-          href="https://docs.google.com/forms/d/e/1FAIpQLSe-Ol2lA1RIO-h28kjvkVy1B0yBGDCyPpaRP_syn9uctTt0Zw/viewform"
+          href="https://docs.google.com/forms/d/e/1FAIpQLSf416OhNnRTRJIGLK25_PWhQePqv9z2MKuW9TrbK6j8d6gRBg/viewform"
           target="_blank"
           rel="noopener noreferrer"
           className="inline-flex items-center gap-3 px-8 py-4 font-semibold rounded-sm text-base transition-opacity hover:opacity-90"
