@@ -872,8 +872,8 @@ export const trucks: Truck[] = [
     condition: "Used",
     vin: "3AKJHHDR1RSVA8454",
 
-    price: 25000,
-    downPayment: 3000,
+    price: 32000,
+    downPayment: 7000,
     currency: "USD",
 
     mileage: 225000,
