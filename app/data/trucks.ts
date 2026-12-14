@@ -81,8 +81,8 @@ export const trucks: Truck[] = [
     vin: "3AKJHHDR9PSUH3028",
     hours: 11811,
 
-    price: 13000,
-    downPayment: 2000,
+    price: 25000,
+    downPayment: 5000,
     currency: "USD",
 
     mileage: 287402,
@@ -169,48 +169,50 @@ export const trucks: Truck[] = [
   //   cabStyle: "Conventional",
   // },
 
-  // {
-  //   id: "freightliner-cascadia-uc5646",
-  //   name: "Freightliner Cascadia 126",
-  //   brand: "Freightliner",
-  //   year: 2022,
-  //   condition: "Used",
-  //   stockNumber: "UC5646",
-  //   vin: "3AKJHHDR5NSNC7132",
+  {
+    id: "freightliner-cascadia-uc5646",
+    name: "Freightliner Cascadia 126",
+    brand: "Freightliner",
+    year: 2022,
+    condition: "Used",
+    stockNumber: "UC5646",
+    vin: "3AKJHHDR5NSNC7132",
 
-  //   price: 12500,
-  //   downPayment: 2000,
-  //   currency: "USD",
+    price: 17000,
+    downPayment: 3000,
+    currency: "USD",
 
-  //   mileage: 431254,
-  //   mileageUnit: "mi",
+    mileage: 431254,
+    mileageUnit: "mi",
 
-  //   image: "/images/truck6%20(1).jpeg",
-  //   images: galleryImages("truck6", 16),
+    image: "/images/truck6%20(1).jpeg",
+    images: galleryImages("truck6", 16),
 
-  //   description:
-  //     "2022 Freightliner Cascadia 126 with Detroit DD15 engine producing 455 HP. Equipped with Detroit DT12 12-speed automated transmission, 6x4 drive, Air Ride suspension, and tandem rear axles. All aluminum wheels and 223-inch wheelbase. Raised roof sleeper configuration for long-haul comfort.",
-  //   category: "tractor",
+    description:
+      "2022 Freightliner Cascadia 126 with Detroit DD15 engine producing 455 HP. Equipped with Detroit DT12 12-speed automated transmission, 6x4 drive, Air Ride suspension, and tandem rear axles rated at 40,000 lb. All aluminum wheels and 223-inch wheelbase. Raised roof sleeper with fresh mattress and clean grey interior for long-haul comfort.",
+    category: "tractor",
 
-  //   engine: "Detroit DD15 — 14.81L Inline-6",
-  //   engineManufacturer: "Detroit",
-  //   engineModel: "DD15",
-  //   engineDisplacement: 14.81,
-  //   horsepower: 455,
-  //   fuelType: "Diesel",
+    engine: "Detroit DD15 — 14.81L Inline-6",
+    engineManufacturer: "Detroit",
+    engineModel: "DD15",
+    engineDisplacement: 14.81,
+    horsepower: 455,
+    fuelType: "Diesel",
 
-  //   transmission: "Detroit DT12 12-Speed Automated",
-  //   transmissionSpeeds: 12,
+    transmission: "Detroit DT12 12-Speed Automated",
+    transmissionSpeeds: 12,
 
-  //   drive: "6x4",
-  //   suspension: "Air Ride",
-  //   rearAxles: "Tandem",
-  //   gvwr: "Class 8: 33,001 pounds or greater",
-  //   wheelType: "All Aluminum",
-  //   wheelbase: "223 in",
-  //   driveSide: "Left Hand Drive",
-  //   sleeperType: "Raised Roof Sleeper",
-  // },
+    drive: "6x4",
+    suspension: "Air Ride",
+    rearAxles: "Tandem (40,000 lb)",
+    gvwr: "Class 8: 33,001 pounds or greater",
+    wheelType: "All Aluminum",
+    wheelbase: "223 in",
+    driveSide: "Left Hand Drive",
+    sleeperType: "Raised Roof Sleeper",
+    color: "Grey",
+    cabStyle: "Conventional",
+  },
 
   // {
   //   id: "freightliner-cascadia-2339",
@@ -412,8 +414,8 @@ export const trucks: Truck[] = [
     stockNumber: "95948",
     vin: "4V4C9EH1RN643459",
 
-    price: 15000,
-    downPayment: 2000,
+    price: 30000,
+    downPayment: 7000,
     currency: "USD",
 
     mileage: 382465,
@@ -459,8 +461,8 @@ export const trucks: Truck[] = [
     stockNumber: "UC5543",
     vin: "4V4NC9EH1PN308439",
 
-    price: 13500,
-    downPayment: 1500,
+    price: 21000,
+    downPayment: 4000,
     currency: "USD",
 
     mileage: 357079,
@@ -505,8 +507,8 @@ export const trucks: Truck[] = [
     vin: "4V4NC9EH1RN662531",
     dot: true,
 
-    price: 15000,
-    downPayment: 2000,
+    price: 35000,
+    downPayment: 7000,
     currency: "USD",
 
     mileage: 168605,
@@ -781,8 +783,8 @@ export const trucks: Truck[] = [
     condition: "Used",
     vin: "1XPBDP9X8MD742911",
 
-    price: 18000,
-    downPayment: 2000,
+    price: 22000,
+    downPayment: 5000,
     currency: "USD",
 
     mileage: 375462,
@@ -908,6 +910,48 @@ export const trucks: Truck[] = [
     hasApu: true,
     fuelCapacity: "300 gal",
     color: "Gray",
+    cabStyle: "Conventional",
+  },
+
+  {
+    id: "peterbilt-579-truck38",
+    name: "Peterbilt 579",
+    brand: "Peterbilt",
+    year: 2023,
+    condition: "Used",
+
+    price: 26000,
+    downPayment: 6000,
+    currency: "USD",
+
+    mileage: 327000,
+    mileageUnit: "mi",
+
+    image: "/images/truck38%20(1).jpeg",
+    images: galleryImages("truck38", 12),
+
+    description:
+      "2023 Peterbilt 579 sleeper in eye-catching green with matching green-painted frame. Cummins X15 engine paired with a 12-speed automatic transmission, APU equipped, and 327,000 miles. Raised roof sleeper with bunk, black leather seats, polished aluminum wheels, stainless quarter fenders, and a clean, detailed engine bay. A sharp, late-model long-haul tractor ready to work.",
+    category: "tractor",
+
+    engine: "Cummins X15",
+    engineManufacturer: "Cummins",
+    engineModel: "X15",
+    engineDisplacement: 15,
+    horsepower: 450,
+    fuelType: "Diesel",
+
+    transmission: "12-Speed Automatic",
+    transmissionSpeeds: 12,
+
+    drive: "6x4",
+    rearAxles: "Tandem",
+    gvwr: "Class 8: 33,001 pounds or greater",
+    wheelType: "Aluminum",
+    driveSide: "Left Hand Drive",
+    sleeperType: "Raised Roof Sleeper",
+    hasApu: true,
+    color: "Green",
     cabStyle: "Conventional",
   },
 
